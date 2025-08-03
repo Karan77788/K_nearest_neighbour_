@@ -1,0 +1,25 @@
+body {
+    font-family: Arial;
+    background-color: #007BFF;
+    color: white;
+    text-align: center;
+    padding: 40px;
+}
+
+input, button {
+    padding: 10px;
+    margin: 5px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+button {
+    font-size: 13px;
+}
+
+.result {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: yellow;
+}
